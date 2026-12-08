@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Бесплатный тренажёр практического английского для путешествий.">
+  <title>OpenTravel English — английский для поездок</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">OT</span><div><strong>OpenTravel English</strong><small>Практический английский для поездок</small></div></div>
+    <span class="tag">Open source · Бесплатно</span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">УЧИМ ТО, ЧТО ПРИГОДИТСЯ В ДОРОГЕ</p>
+      <h1>Меньше зубрёжки.<br><em>Больше уверенности</em> в поездке.</h1>
+      <p class="lead">Короткие фразы для отеля, магазина и паспортного контроля. Повторяйте, проверяйте себя и возвращайтесь к трудным выражениям.</p>
+    </section>
+    <section class="panel">
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="Категории">
+          <button class="tab active" data-category="all">Все темы</button>
+          <button class="tab" data-category="hotel">Отель</button>
+          <button class="tab" data-category="shop">Магазин</button>
+          <button class="tab" data-category="border">Граница</button>
+        </div>
+        <label class="filter"><input type="checkbox" id="difficultOnly"> Только на повторение</label>
+      </div>
+      <div class="progress-row"><span id="counter">Карточка 1 из 1</span><span id="progressText">Выучено: 0</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <article class="flashcard" id="flashcard" tabindex="0" aria-label="Карточка. Нажмите, чтобы увидеть перевод">
+        <span class="card-label" id="categoryLabel">ОТЕЛЬ</span>
+        <p class="hint" id="hint">Как сказать по-английски?</p>
+        <h2 id="phrase">I have a booking.</h2>
+        <p class="translation hidden" id="translation">У меня есть бронирование.</p>
+        <button class="reveal" id="revealBtn">Показать перевод</button>
+      </article>
+      <div class="actions">
+        <button class="secondary" id="prevBtn">← Назад</button>
+        <button class="secondary" id="repeatBtn">Повторить</button>
+        <button class="primary" id="knownBtn">Знаю ✓</button>
+        <button class="secondary" id="nextBtn">Дальше →</button>
+      </div>
+      <p class="note" id="status" aria-live="polite">Нажмите на карточку или «Показать перевод».</p>
+    </section>
+    <section class="about">
+      <div><span class="number">01</span><h3>Сначала вспомните</h3><p>Прочитайте английскую фразу и попробуйте перевести её самостоятельно.</p></div>
+      <div><span class="number">02</span><h3>Проверьте себя</h3><p>Откройте перевод. Не торопитесь — важнее уверенное воспроизведение.</p></div>
+      <div><span class="number">03</span><h3>Повторите трудное</h3><p>Отмечайте фразы для повторения. Ваш прогресс сохраняется в браузере.</p></div>
+    </section>
+  </main>
+  <footer>OpenTravel English · MIT License · Учебный проект сообщества</footer>
+  <script src="app.js"></script>
+</body>
+</html>
