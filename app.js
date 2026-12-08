@@ -28,7 +28,7 @@ function speak(){
  speechSynthesis.cancel();
  const utterance=new SpeechSynthesisUtterance(phrase);
  utterance.lang="en-GB";
- utterance.rate=0.85;
+ utterance.rate=0.65;
  speechSynthesis.speak(utterance);
 }
 $("speakBtn").addEventListener("click",e=>{
