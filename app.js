@@ -22,6 +22,19 @@ let category="all", index=0, shown=false;
 let review = JSON.parse(localStorage.getItem("ote-review") || "[]");
 let known = JSON.parse(localStorage.getItem("ote-known") || "[]");
 function save(){localStorage.setItem("ote-review",JSON.stringify(review));localStorage.setItem("ote-known",JSON.stringify(known))}
+function speak(){
+ const phrase=$("phrase").textContent;
+ if(!phrase || !("speechSynthesis" in window))return;
+ speechSynthesis.cancel();
+ const utterance=new SpeechSynthesisUtterance(phrase);
+ utterance.lang="en-GB";
+ utterance.rate=0.85;
+ speechSynthesis.speak(utterance);
+}
+$("speakBtn").addEventListener("click",e=>{
+ e.stopPropagation();
+ speak();
+});
 function list(){return cards.map((x,i)=>({...x,i})).filter(x=>(category==="all"||x.c===category)&&(!$("difficultOnly").checked||review.includes(x.i)))}
 function render(){
  const arr=list();
